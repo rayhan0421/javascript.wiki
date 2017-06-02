@@ -1,4 +1,17 @@
-        function traverse(state) {
+       
+function traverse(state) {
+    handle(state.board);
+    if (state.possibleMoves) {
+        $.each(state.possibleMoves, function(i, possibleMove) {
+             traverse(possibleMove);
+        });
+    }
+}
+
+.............................
+***
+
+ function traverse(state) {
          var queue = [],
           next = state;
         while (next) {
