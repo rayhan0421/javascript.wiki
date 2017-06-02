@@ -1,5 +1,5 @@
-             `
-              Walk in html dom with recursive function.
+             
+ Walk in html dom with recursive function.
 
     TraversDomTree(node){
             console.log(node);
@@ -19,4 +19,4 @@ To Implement,
         TraversDomTree(node);
 
 
-             ` 
+             
