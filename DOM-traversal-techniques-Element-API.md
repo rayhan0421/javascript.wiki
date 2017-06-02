@@ -17,6 +17,8 @@ To Implement,
         OR
         var node= Document.getElementById('idname');
         TraversDomTree(node);
-
+        OR
+        element = document.querySelector(selectors);  
+        TraversDomTree(element);
 
              
