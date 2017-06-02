@@ -2,7 +2,7 @@
 
         TraversDomTree(node){
                 console.log(node);
-              for(node=node.irstChild;node!=null;node=node.nextSibling){
+              for(node=node.firstChild;node!=null;node=node.nextSibling){
                 TraversDomTree(node);
                }    
          }           
