@@ -1,15 +1,14 @@
        
-function traverse(state) {
-    handle(state.board);
-    if (state.possibleMoves) {
-        $.each(state.possibleMoves, function(i, possibleMove) {
-             traverse(possibleMove);
-        });
-    }
-}
+          function traverse(state) {
+          handle(state.board);
+            if (state.possibleMoves) {
+               $.each(state.possibleMoves, function(i, possibleMove) {
+                   traverse(possibleMove);
+               });
+         }
+         }
 
-.............................
-***
+example 2 without recursive
 
  function traverse(state) {
          var queue = [],
