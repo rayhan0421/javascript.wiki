@@ -13,6 +13,6 @@
 
         for (var i = 0; i< n.children.length; i++) {
         queue.push(n.children[i]);
-        }
-      }
-};
+           }
+         }
+       };
