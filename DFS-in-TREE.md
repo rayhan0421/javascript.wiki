@@ -1,18 +1,18 @@
-Tree.prototype.traverse = function (callback) {
-  var stack=[this];
-  var n;
+         Tree.prototype.traverse = function (callback) {
+           var stack=[this];
+           var n;
 
-  while(stack.length>0) {
+           while(stack.length>0) {
 
-    n = stack.pop();
-    callback(n.value);
+           n = stack.pop();
+           callback(n.value);
 
-    if (!n.children) {
-      continue;
-    }
+          if (!n.children) {
+            continue;
+           }
 
-    for (var i = n.children.length-1; i>=0; i--) {
-       stack.push(n.children[i]);
-    }
-  }
-};
+         for (var i = n.children.length-1; i>=0; i--) {
+           stack.push(n.children[i]);
+            }
+         }
+        };
